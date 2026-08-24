@@ -1,10 +1,10 @@
 {
-  "version": "17.3",
-  "notes": "起動できなかったときに原因が残り、自動でこちらへ送られるようにしました。自動更新にも対応（録画中は更新しません）",
+  "version": "19.5",
+  "notes": "## ⬇ ダウンロードするのはこれ\n\n### 👉 **`Minutes_Setup_v19.5.zip`**（149MB）\n\n初めての方はこれ1つだけ落としてください。\n\n<sub>※ 下の **Source code (zip / tar.gz)** は落とさないでください（説明書しか入っていません）。<br>\n※ **Minutes_Update_...** はアプリが更新のときに自分で使うものです。手で落とす必要はありません。</sub>\n\n**展開したら「議事録ツール」フォルダごと**デスクトップなどにコピーして、\n中の `議事録ツール.exe` をダブルクリックしてください。\n（exe だけ取り出すと動きません）\n\n---\n\n### 今回の変更\n\n相手の声が録れていないときに、音が出ているデバイスへ自動で録り先を切り替えるようにしました。あわせて、常駐が起動できなくなっていた不具合と、自分の声が録れないことがあった不具合を直しました。",
   "runtime": "eaf9b89e7587",
-  "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v17.3/Minutes_Update_v17.3.zip",
-  "patch_sha256": "85514e1904a6f85df290054d01d7ba111240caac264cf0120d9f6190e36795f0",
-  "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v17.3/Minutes_Setup_v17.3.zip",
-  "full_sha256": "5ec6f1b2d09def6edb3b0f8b2683e3fd8fa6df4246ba7302174371ae5182b2d3",
+  "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v19.5/Minutes_Update_v19.5.zip",
+  "patch_sha256": "33c9e9b81cb35639f8a03238e7c616034ce3738fad95f2e49410f88fb3c4ef94",
+  "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v19.5/Minutes_Setup_v19.5.zip",
+  "full_sha256": "d5bb54fe4fdcb932b962414af26a7460a13e6e8febfafffc2d3252ee0cf81b1e",
   "revoked": []
 }
