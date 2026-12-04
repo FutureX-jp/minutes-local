@@ -1,10 +1,18 @@
 {
-  "version": "20.6",
-  "notes": "## ⬇ ダウンロードするのはこれ\n\n### 👉 **`Minutes_Setup_v20.6.zip`**（149MB）\n\n初めての方はこれ1つだけ落としてください。\n\n<sub>※ 下の **Source code (zip / tar.gz)** は落とさないでください（説明書しか入っていません）。<br>\n※ **Minutes_Update_...** はアプリが更新のときに自分で使うものです。手で落とす必要はありません。</sub>\n\n**展開したら「議事録ツール」フォルダごと**デスクトップなどにコピーして、\n中の `議事録ツール.exe` をダブルクリックしてください。\n（exe だけ取り出すと動きません）\n\n---\n\n### 今回の変更\n\n【安全】\n・2026年10月に鍵が漏れたと公表された eMudhra の中間証明書（8種類）で作られた偽の証明書を見分けて、通信を止めるようにしました（自動更新・ライセンス確認・文字起こしモデルの取得など、このツールの通信すべて）\n・自動更新は、更新情報に書かれた値と GitHub が配布ファイルに付けている値の両方が一致したときだけ入れるようにしました\n\n【v19.6〜v20.5 の変更（まとめて公開）】\n・Teams の画面から発言者の名前を読み取るようにしました。名前を直すと、同じ人の発言にも広がります\n・議事録で直した言葉を覚えて、用語集に出すようにしました（どこから覚えたかも表示）\n・保存は上書きで済むようにしました\n・人に渡す用の書き出し（画像入りの1ファイルHTML・画像入りWord）を追加しました\n・発言の順番が入れ替わることがあったのを直しました。録画中の画面に赤い枠を出すようにしました\n・文字起こしが同じ文をもう1周くり返したときや、話していない言葉が出たときに、それを落とすようにしました\n・窓を小さくしてもボタンが隠れないように、画面の配置を作り直しました",
+  "version": "20.7",
+  "notes": "新しい版 1.2.0 が出ました（番号を数え直しました）。",
   "runtime": "5e69e8735c6c",
-  "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v20.6/Minutes_Update_v20.6.zip",
-  "patch_sha256": "3a0b5685ff415c1cdff488cb5378359bfb9ddc0e3ffbba5260e45650b76ef1ab",
-  "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v20.6/Minutes_Setup_v20.6.zip",
-  "full_sha256": "abef8bc32a1ef604c7867073a0ec500dbb82c424a3e08591397a58e43b8398b2",
-  "revoked": []
+  "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v20.7/Minutes_Update_v1.2.0.zip",
+  "patch_sha256": "bebecee0d5f42f1196ac8a18706270eaa40a2696900f1b96631c4a00add3df24",
+  "revoked": [],
+  "url": "https://github.com/FutureX-jp/minutes-local/releases/latest",
+  "now": {
+    "version": "1.2.0",
+    "notes": "【番号】\n・版の番号を 1.2.0 から数え直しました（中身は 20.6 の続きです）\n\n【議事録】\n・会議に名前を付けられるようにしました（一覧に「会議名」の列ができます）\n・議事録の並びを作り直しました（会議名・日時・出席者 → 決まったこと → 宿題 → 発言と画面）。宿題を押すと、その発言へ移動します\n・画面の写真を原寸で残すようにしました。録画は前の約4倍の大きさになります（重いときは 設定「画面の細かさ」で変えられます）\n・出席者を Outlook の予定から拾い、話した人の名前の候補を出すようにしました\n・録画が1分以上あれば議事録を作るようにしました（前は、会議と気づくのが遅いと捨てることがありました）\n\n【渡す・育てる】\n・「共有する」で、形（1ファイルHTML・Word・Excel）と写真を入れるかどうかを選べるようにしました。渡した議事録が書き換えられていないかも確かめられます\n・人物タブ（所属と人の一覧）を追加しました\n・用語集・人物・設定を1つのファイルにして、別のPCへ渡せるようにしました（設定 →「環境設定ファイル」。読み込みは足すだけです）\n\n【そのほか】\n・「動作を確かめる」を追加しました（声・画面・文字起こしを調べて、OK か NG かを理由つきで出します）\n・右上の版の番号を押すと、新しい版が出ていないか自分で確かめられます。会議中は更新の窓を出しません\n・デスクトップのショートカットが、フォルダーの名前によっては開けなかったのを直しました\n",
+    "runtime": "5e69e8735c6c",
+    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.0/Minutes_Update_v1.2.0.zip",
+    "patch_sha256": "bebecee0d5f42f1196ac8a18706270eaa40a2696900f1b96631c4a00add3df24",
+    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.0/Minutes_Setup_v1.2.0.zip",
+    "full_sha256": "da8946efaa792e3dba0425f1d8ab219fbe19e300cfdca670ac735f3848da2254"
+  }
 }
