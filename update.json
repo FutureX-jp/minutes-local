@@ -1,18 +1,18 @@
 {
   "version": "20.7",
-  "notes": "新しい版 1.2.0 が出ました（番号を数え直しました）。",
+  "notes": "新しい版 1.2.1 が出ました（番号を数え直しました）。",
   "runtime": "5e69e8735c6c",
-  "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v20.7/Minutes_Update_v1.2.0.zip",
-  "patch_sha256": "bebecee0d5f42f1196ac8a18706270eaa40a2696900f1b96631c4a00add3df24",
+  "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v20.7/Minutes_Update_v1.2.1.zip",
+  "patch_sha256": "82e496f9cd4ee424e5504fd0de99039cf3ddaf5dd636bc6243471b5c6a17b6c2",
   "revoked": [],
   "url": "https://github.com/FutureX-jp/minutes-local/releases/latest",
   "now": {
-    "version": "1.2.0",
-    "notes": "【番号】\n・版の番号を 1.2.0 から数え直しました（中身は 20.6 の続きです）\n\n【議事録】\n・会議に名前を付けられるようにしました（一覧に「会議名」の列ができます）\n・議事録の並びを作り直しました（会議名・日時・出席者 → 決まったこと → 宿題 → 発言と画面）。宿題を押すと、その発言へ移動します\n・画面の写真を原寸で残すようにしました。録画は前の約4倍の大きさになります（重いときは 設定「画面の細かさ」で変えられます）\n・出席者を Outlook の予定から拾い、話した人の名前の候補を出すようにしました\n・録画が1分以上あれば議事録を作るようにしました（前は、会議と気づくのが遅いと捨てることがありました）\n\n【渡す・育てる】\n・「共有する」で、形（1ファイルHTML・Word・Excel）と写真を入れるかどうかを選べるようにしました。渡した議事録が書き換えられていないかも確かめられます\n・人物タブ（所属と人の一覧）を追加しました\n・用語集・人物・設定を1つのファイルにして、別のPCへ渡せるようにしました（設定 →「環境設定ファイル」。読み込みは足すだけです）\n\n【そのほか】\n・「動作を確かめる」を追加しました（声・画面・文字起こしを調べて、OK か NG かを理由つきで出します）\n・右上の版の番号を押すと、新しい版が出ていないか自分で確かめられます。会議中は更新の窓を出しません\n・デスクトップのショートカットが、フォルダーの名前によっては開けなかったのを直しました\n",
+    "version": "1.2.1",
+    "notes": "【直したこと】\n・設定の「よく出る人の名前」に、作った人のPCの名前が3人ぶん入ったままになっていたのを消しました。知らない名前が入っていたら、設定で消してください\n・議事録づくりに時間がかかるとき、どこで時間がかかっているかを記録に残すようにしました（使う装置と、言葉のモデルの読み込み）\n・マイクが見つからないとき、Windows が知っているマイクの一覧を記録に残すようにしました\n・録る画面の番号が無いPCでも、止まらずに画面1を録るようにしました\n",
     "runtime": "5e69e8735c6c",
-    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.0/Minutes_Update_v1.2.0.zip",
-    "patch_sha256": "bebecee0d5f42f1196ac8a18706270eaa40a2696900f1b96631c4a00add3df24",
-    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.0/Minutes_Setup_v1.2.0.zip",
-    "full_sha256": "da8946efaa792e3dba0425f1d8ab219fbe19e300cfdca670ac735f3848da2254"
+    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.1/Minutes_Update_v1.2.1.zip",
+    "patch_sha256": "82e496f9cd4ee424e5504fd0de99039cf3ddaf5dd636bc6243471b5c6a17b6c2",
+    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.1/Minutes_Setup_v1.2.1.zip",
+    "full_sha256": "b14e39f4c0765efcb20c2d2083240d103a1622486b5d6e3f69fb2b88d899073a"
   }
 }
