@@ -9,12 +9,12 @@
     "url": "https://github.com/FutureX-jp/minutes-local/releases/latest"
   },
   "next": {
-    "version": "1.2.3",
-    "notes": "【グラフィックボード】\n・すでに入れてある方も、この更新だけで使えるようになりました。NVIDIA のグラフィックボードがあるPCでは、更新のあと、要る部品（約550MB）を続けて自動で入れます\n・zip を落として上書きする必要はありません\n",
+    "version": "1.2.4",
+    "notes": "【更新】\n・更新の入れ替えのやり方を変えました\n・新しい版の確認がつながらなかったとき、少しおいてもう一度確かめます\n【不具合の記録】\n・「動作を確かめる」の窓に「不具合の記録を送る」を足しました。送る中身を見てから送れます\n・うまく動かなかったときの記録を自動で送るかを、1度だけ聞きます（選ばなければ送りません）\n",
     "runtime": "5e69e8735c6c",
-    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.3/Minutes_Update_v1.2.3.zip",
-    "patch_sha256": "5d71238d3c8df5d2fea5444cc98865c70ba7b8b467b447e2dc3c39b2ffe9b81e",
-    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.3/Minutes_Setup_v1.2.3.zip",
-    "full_sha256": "2ec9f13d0ae8971a3e279e2eb2c26e989d9c9e46fc40123b1efa39f6d315303c"
+    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.4/Minutes_Update_v1.2.4.zip",
+    "patch_sha256": "a51580fc42d48f28f5b9c52ac49ed51a2c9c0feb65abdd1da6880a4d53c39b8c",
+    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.4/Minutes_Setup_v1.2.4.zip",
+    "full_sha256": "efbd772753db3749157eedcb0bb80fef51e24c73c92f3a134a013cd72207bb38"
   }
 }
