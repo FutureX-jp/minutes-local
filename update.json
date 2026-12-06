@@ -1,18 +1,18 @@
 {
   "version": "20.7",
-  "notes": "新しい版 1.2.1 が出ました（番号を数え直しました）。",
+  "notes": "新しい版 1.2.2 が出ました（番号を数え直しました）。",
   "runtime": "5e69e8735c6c",
-  "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v20.7/Minutes_Update_v1.2.1.zip",
-  "patch_sha256": "82e496f9cd4ee424e5504fd0de99039cf3ddaf5dd636bc6243471b5c6a17b6c2",
+  "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v20.7/Minutes_Update_v1.2.2.zip",
+  "patch_sha256": "1c0617942b49c082dd470b996bc88d4e0bcd42ea0a69d552814aa089828450a4",
   "revoked": [],
   "url": "https://github.com/FutureX-jp/minutes-local/releases/latest",
   "now": {
-    "version": "1.2.1",
-    "notes": "【直したこと】\n・議事録づくりに時間がかかるとき、どこで時間がかかっているかを記録に残すようにしました（使う装置と、言葉のモデルの読み込み）\n・マイクが見つからないとき、Windows が知っているマイクの一覧を記録に残すようにしました\n・録る画面の番号が無いPCでも、止まらずに画面1を録るようにしました\n",
+    "version": "1.2.2",
+    "notes": "【グラフィックボード】\n・NVIDIA のグラフィックボードがあるPCで、文字起こしにそれを使うようにしました。要る部品を最初から入れてあります（そのぶん zip は約710MBになりました）\n・すでに入れてある方は、新しい zip を落として、今の「議事録ツール」フォルダへ上書きしてください。設定と議事録は残ります（アプリからの更新では、この部品は入りません）\n\n【そのほか】\n・グラフィックボードでうまく動かないときは、自動で CPU に切り替えて議事録を作ります\n",
     "runtime": "5e69e8735c6c",
-    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.1/Minutes_Update_v1.2.1.zip",
-    "patch_sha256": "82e496f9cd4ee424e5504fd0de99039cf3ddaf5dd636bc6243471b5c6a17b6c2",
-    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.1/Minutes_Setup_v1.2.1.zip",
-    "full_sha256": "b14e39f4c0765efcb20c2d2083240d103a1622486b5d6e3f69fb2b88d899073a"
+    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.2/Minutes_Update_v1.2.2.zip",
+    "patch_sha256": "1c0617942b49c082dd470b996bc88d4e0bcd42ea0a69d552814aa089828450a4",
+    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.2/Minutes_Setup_v1.2.2.zip",
+    "full_sha256": "6f181ff02dba87b7410d8c9cd8a5ab55edc9ab5b2b03a9f8e7c4d67f3783d9d7"
   }
 }
