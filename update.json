@@ -8,7 +8,7 @@
   "url": "https://github.com/FutureX-jp/minutes-local/releases/latest",
   "now": {
     "version": "1.2.1",
-    "notes": "【直したこと】\n・設定の「よく出る人の名前」に、作った人のPCの名前が3人ぶん入ったままになっていたのを消しました。知らない名前が入っていたら、設定で消してください\n・議事録づくりに時間がかかるとき、どこで時間がかかっているかを記録に残すようにしました（使う装置と、言葉のモデルの読み込み）\n・マイクが見つからないとき、Windows が知っているマイクの一覧を記録に残すようにしました\n・録る画面の番号が無いPCでも、止まらずに画面1を録るようにしました\n",
+    "notes": "【直したこと】\n・議事録づくりに時間がかかるとき、どこで時間がかかっているかを記録に残すようにしました（使う装置と、言葉のモデルの読み込み）\n・マイクが見つからないとき、Windows が知っているマイクの一覧を記録に残すようにしました\n・録る画面の番号が無いPCでも、止まらずに画面1を録るようにしました\n",
     "runtime": "5e69e8735c6c",
     "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.1/Minutes_Update_v1.2.1.zip",
     "patch_sha256": "82e496f9cd4ee424e5504fd0de99039cf3ddaf5dd636bc6243471b5c6a17b6c2",
