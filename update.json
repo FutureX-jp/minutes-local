@@ -1,18 +1,18 @@
 {
   "version": "20.7",
-  "notes": "新しい版 1.2.2 が出ました（番号を数え直しました）。",
+  "notes": "新しい版 1.2.3 が出ました（番号を数え直しました）。",
   "runtime": "5e69e8735c6c",
-  "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v20.7/Minutes_Update_v1.2.2.zip",
-  "patch_sha256": "1c0617942b49c082dd470b996bc88d4e0bcd42ea0a69d552814aa089828450a4",
+  "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v20.7/Minutes_Update_v1.2.3.zip",
+  "patch_sha256": "5d71238d3c8df5d2fea5444cc98865c70ba7b8b467b447e2dc3c39b2ffe9b81e",
   "revoked": [],
   "url": "https://github.com/FutureX-jp/minutes-local/releases/latest",
   "now": {
-    "version": "1.2.2",
-    "notes": "【グラフィックボード】\n・NVIDIA のグラフィックボードがあるPCで、文字起こしにそれを使うようにしました。要る部品を最初から入れてあります（そのぶん zip は約710MBになりました）\n・すでに入れてある方は、新しい zip を落として、今の「議事録ツール」フォルダへ上書きしてください。設定と議事録は残ります（アプリからの更新では、この部品は入りません）\n\n【そのほか】\n・グラフィックボードでうまく動かないときは、自動で CPU に切り替えて議事録を作ります\n",
+    "version": "1.2.3",
+    "notes": "【グラフィックボード】\n・すでに入れてある方も、この更新だけで使えるようになりました。NVIDIA のグラフィックボードがあるPCでは、更新のあと、要る部品（約550MB）を続けて自動で入れます\n・zip を落として上書きする必要はありません\n",
     "runtime": "5e69e8735c6c",
-    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.2/Minutes_Update_v1.2.2.zip",
-    "patch_sha256": "1c0617942b49c082dd470b996bc88d4e0bcd42ea0a69d552814aa089828450a4",
-    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.2/Minutes_Setup_v1.2.2.zip",
-    "full_sha256": "6f181ff02dba87b7410d8c9cd8a5ab55edc9ab5b2b03a9f8e7c4d67f3783d9d7"
+    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.3/Minutes_Update_v1.2.3.zip",
+    "patch_sha256": "5d71238d3c8df5d2fea5444cc98865c70ba7b8b467b447e2dc3c39b2ffe9b81e",
+    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.3/Minutes_Setup_v1.2.3.zip",
+    "full_sha256": "2ec9f13d0ae8971a3e279e2eb2c26e989d9c9e46fc40123b1efa39f6d315303c"
   }
 }
