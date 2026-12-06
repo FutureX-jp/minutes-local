@@ -1,12 +1,14 @@
 {
-  "version": "20.7",
-  "notes": "新しい版 1.2.3 が出ました（番号を数え直しました）。",
-  "runtime": "5e69e8735c6c",
-  "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v20.7/Minutes_Update_v1.2.3.zip",
-  "patch_sha256": "5d71238d3c8df5d2fea5444cc98865c70ba7b8b467b447e2dc3c39b2ffe9b81e",
+  "version": "17.0",
+  "notes": "",
   "revoked": [],
   "url": "https://github.com/FutureX-jp/minutes-local/releases/latest",
   "now": {
+    "version": "1.2.0",
+    "notes": "",
+    "url": "https://github.com/FutureX-jp/minutes-local/releases/latest"
+  },
+  "next": {
     "version": "1.2.3",
     "notes": "【グラフィックボード】\n・すでに入れてある方も、この更新だけで使えるようになりました。NVIDIA のグラフィックボードがあるPCでは、更新のあと、要る部品（約550MB）を続けて自動で入れます\n・zip を落として上書きする必要はありません\n",
     "runtime": "5e69e8735c6c",
