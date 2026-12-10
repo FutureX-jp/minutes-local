@@ -9,12 +9,12 @@
     "url": "https://github.com/FutureX-jp/minutes-local/releases/latest"
   },
   "next": {
-    "version": "1.3.0",
-    "notes": "【文字起こし】精度を「高い」「普通」から選べます／前の版のモデルは、新しいモデルに置き換わったあと自動で削除します／モデルのダウンロードが速くなりました　【議事録】発言ごとに、そのときの音声を聞けます（速さも変えられます）",
+    "version": "1.3.1",
+    "notes": "【用語集】議事録を直したとき、言葉まるごとで直し方を覚えるようにしました",
     "runtime": "5e69e8735c6c",
-    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.0/Minutes_Update_v1.3.0.zip",
-    "patch_sha256": "f4093531de713d180547f41fc889dda1ecd469ac6c52958abbdc9f8c1abbd603",
-    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.0/Minutes_Setup_v1.3.0.zip",
-    "full_sha256": "11550023f743d45abda2dbfd0fe0a6639fd93455d9e956b5a1ab135cb1fc43e6"
+    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.1/Minutes_Update_v1.3.1.zip",
+    "patch_sha256": "408bdfb196590db1edd6bf276951bdc4438d432b53c7f3d27cdd707ddbd7d6ba",
+    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.1/Minutes_Setup_v1.3.1.zip",
+    "full_sha256": "0ea22fbab12e313776789de09acedfd6ccf0e0b322f6a0e8bad44c4fefd0c09e"
   }
 }
