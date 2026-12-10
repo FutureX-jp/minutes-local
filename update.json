@@ -9,12 +9,12 @@
     "url": "https://github.com/FutureX-jp/minutes-local/releases/latest"
   },
   "next": {
-    "version": "1.2.5",
-    "notes": "【文字起こし】文字起こしの部品を同梱しました／議事録を作れなかった会議も一覧に出して、お知らせします　【更新】更新のあいだ、進み具合を表示します　【録画中の表示】録画中の札と、画面のふちの赤枠を出します／通知領域にアイコンを出します　【そのほか】管理者でなくても、自動起動を登録できます",
+    "version": "1.3.0",
+    "notes": "【文字起こし】精度を「高い」「普通」から選べます／前の版のモデルは、新しいモデルに置き換わったあと自動で削除します／モデルのダウンロードが速くなりました　【議事録】発言ごとに、そのときの音声を聞けます（速さも変えられます）",
     "runtime": "5e69e8735c6c",
-    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.5/Minutes_Update_v1.2.5.zip",
-    "patch_sha256": "b96192be481e3459f0ecaf4ab02e527b6db473141500686e3c3800c026ecb29f",
-    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.2.5/Minutes_Setup_v1.2.5.zip",
-    "full_sha256": "cde75203e3d5dacc0159f9ad9862e4349244d5c294b40f487516cc07ce7bbd75"
+    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.0/Minutes_Update_v1.3.0.zip",
+    "patch_sha256": "f4093531de713d180547f41fc889dda1ecd469ac6c52958abbdc9f8c1abbd603",
+    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.0/Minutes_Setup_v1.3.0.zip",
+    "full_sha256": "11550023f743d45abda2dbfd0fe0a6639fd93455d9e956b5a1ab135cb1fc43e6"
   }
 }
