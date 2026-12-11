@@ -9,12 +9,12 @@
     "url": "https://github.com/FutureX-jp/minutes-local/releases/latest"
   },
   "next": {
-    "version": "1.3.1",
-    "notes": "【用語集】議事録を直したとき、言葉まるごとで直し方を覚えるようにしました",
+    "version": "1.3.2",
+    "notes": "【改善】ウイルス対策ソフトをお使いの環境での安定性を向上しました／Bluetooth 接続のイヤホン・ヘッドセットご利用時の音声の安定性を向上しました／画像の多い議事録の表示を軽くしました／用語集の「状態」の表示を見直し、説明と凡例を追加しました　【不具合の修正】発言の先頭に、会話と関係のない語句が入る場合がある問題を修正しました",
     "runtime": "5e69e8735c6c",
-    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.1/Minutes_Update_v1.3.1.zip",
-    "patch_sha256": "408bdfb196590db1edd6bf276951bdc4438d432b53c7f3d27cdd707ddbd7d6ba",
-    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.1/Minutes_Setup_v1.3.1.zip",
-    "full_sha256": "0ea22fbab12e313776789de09acedfd6ccf0e0b322f6a0e8bad44c4fefd0c09e"
+    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.2/Minutes_Update_v1.3.2.zip",
+    "patch_sha256": "9b96a46a021d848329676a93788ed961459582b3e65b3f7f622e8231cdfc4311",
+    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.2/Minutes_Setup_v1.3.2.zip",
+    "full_sha256": "1aee757721af228d243c89e1f0a722e49f5fee1aa026ad0edb087752aa0d2669"
   }
 }
