@@ -17,5 +17,13 @@
     "patch_sha256": "1ade98da0b9a6a49d1631e1b204515c09d9085687bb9c609b1430d95296e72e1",
     "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.4/Minutes_Setup_v1.3.4.zip",
     "full_sha256": "0973270cb6a4d1cfde93085a1e38aeaa3ac1062c22aa6406f6beb26515b4ccf2"
-  }
+  },
+  "news": [
+    {
+      "id": "2026-12-19-1",
+      "date": "2026-12-19",
+      "title": "バージョン 1.3.4 を公開しました",
+      "body": "お知らせと、ご要望を送る欄を追加しました。"
+    }
+  ]
 }
