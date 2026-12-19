@@ -9,12 +9,13 @@
     "url": "https://github.com/FutureX-jp/minutes-local/releases/latest"
   },
   "next": {
-    "version": "1.3.3",
-    "notes": "【新機能】\n・議事録の中から発言を検索できるようになりました\n・会議から言葉を検索できるようになりました\n\n【改善】\n・会議の一覧に議事録の作成状況を表示するようにしました\n・「共有する」画面と議事録一覧の表示を見直しました\n\n【不具合の修正】\n・拡大率が100%以外の画面で、文字やボタンが小さくなる問題を修正しました\n・別の場所の古い版が動いていると、会議を検知できない問題を修正しました\n\n【お知らせ】\n品質改善のため、使用統計情報・エラー情報・用語集の修正データを開発元へ送信します（会議の内容は含みません。設定でいつでも無効にできます）",
+    "version": "1.3.4",
+    "notes": "【新機能】\n・お知らせを追加しました\n・ご要望を送れるようになりました\n\n【改善】\n・ボタンと表示の言葉を見直しました\n・同梱している部品を見直し、配布ファイルを小さくしました",
     "runtime": "5e69e8735c6c",
-    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.3/Minutes_Update_v1.3.3.zip",
-    "patch_sha256": "81787d1d3fa6088bec162f8488109952886387c2251cd37c3ac8847578a5f3af",
-    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.3/Minutes_Setup_v1.3.3.zip",
-    "full_sha256": "c235eacb70da7323029e97b085f31f679a458d6af4f530e2a326b9b0a97ffb9b"
+    "runtime2": "80afc4fc7eec",
+    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.4/Minutes_Update_v1.3.4.zip",
+    "patch_sha256": "1ade98da0b9a6a49d1631e1b204515c09d9085687bb9c609b1430d95296e72e1",
+    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.4/Minutes_Setup_v1.3.4.zip",
+    "full_sha256": "0973270cb6a4d1cfde93085a1e38aeaa3ac1062c22aa6406f6beb26515b4ccf2"
   }
 }
