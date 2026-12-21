@@ -9,14 +9,14 @@
     "url": "https://github.com/FutureX-jp/minutes-local/releases/latest"
   },
   "next": {
-    "version": "1.3.4",
-    "notes": "【新機能】\n・お知らせを追加しました\n・ご要望を送れるようになりました\n\n【改善】\n・ボタンと表示の言葉を見直しました\n・同梱している部品を見直し、配布ファイルを小さくしました",
+    "version": "1.3.5",
+    "notes": "【修正】スピーカーやヘッドセットを複数つないでいるPCで、会議の録画が自動で始まらないことがある問題を修正しました",
     "runtime": "5e69e8735c6c",
     "runtime2": "80afc4fc7eec",
-    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.4/Minutes_Update_v1.3.4.zip",
-    "patch_sha256": "1ade98da0b9a6a49d1631e1b204515c09d9085687bb9c609b1430d95296e72e1",
-    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.4/Minutes_Setup_v1.3.4.zip",
-    "full_sha256": "0973270cb6a4d1cfde93085a1e38aeaa3ac1062c22aa6406f6beb26515b4ccf2"
+    "patch_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.5/Minutes_Update_v1.3.5.zip",
+    "patch_sha256": "8315ac6933cbcd9dc7e6ebc8ba27a897573611afae8ea4e251779000eac04b64",
+    "full_url": "https://github.com/FutureX-jp/minutes-local/releases/download/v1.3.5/Minutes_Setup_v1.3.5.zip",
+    "full_sha256": "fc5715afd301e3323e7af59e0f4f3a020c46579a2862291321d026c760bb456d"
   },
   "news": [
     {
